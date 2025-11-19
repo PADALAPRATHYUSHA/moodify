@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Moodify — Mood & Daily Inspiration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <video class="bg-video" autoplay muted loop playsinline>
+    <source src="1.mp4" type="video/mp4">
+</video>
+    
+  <main class="container">
+    <header>
+      <h1>Moodify</h1>
+      <p class="subtitle">Choose a mood — get music & a daily quote</p>
+    </header>
+
+    <section class="moods" aria-label="Select your mood">
+      <button class="mood-btn" data-mood="happy" aria-pressed="false">😀 <span>Happy</span></button>
+      <button class="mood-btn" data-mood="calm" aria-pressed="false">😌 <span>Calm</span></button>
+      <button class="mood-btn" data-mood="motivated" aria-pressed="false">💪 <span>Motivated</span></button>
+      <button class="mood-btn" data-mood="sad" aria-pressed="false">😢 <span>Sad</span></button>
+      <button class="mood-btn" data-mood="relaxed" aria-pressed="false">🎧 <span>Relaxed</span></button>
+    </section>
+
+    <section class="display">
+      <div class="emoji-large" id="emoji">🙂</div>
+
+      <div class="controls">
+        <button id="playPause" aria-label="Play or pause">Play ▶</button>
+        <label for="volume">Volume</label>
+        <input id="volume" type="range" min="0" max="1" step="0.01" value="0.7" />
+      </div>
+
+      <blockquote id="quote" class="quote">Choose a mood to get your quote of the day.</blockquote>
+    </section>
+
+    <!-- audio element (we swap src in JS) -->
+    <audio id="player" preload="none"></audio>
+
+    
+  </main>
+
+  <script src="script.js"></script>
+</body>
+<div class="stars"></div>
+<div class="stars2"></div>
+<div class="stars3"></div>
+
+</html>
